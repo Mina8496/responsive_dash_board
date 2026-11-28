@@ -22,7 +22,7 @@ class CustomDrawer extends StatelessWidget {
             ),
           ),
           SliverToBoxAdapter(child: SizedBox(height: 8.0)),
-          SliverToBoxAdapter(child: DrawerItemListView()),
+          DrawerItemListView(),
           SliverFillRemaining(
             hasScrollBody: false,
             child: Column(
