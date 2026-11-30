@@ -1,0 +1,63 @@
+import 'package:flutter/material.dart';
+import 'package:responsive_dash_board/model/all_expenses_item_header_model.dart';
+import 'package:responsive_dash_board/utils/app_images.dart';
+import 'package:responsive_dash_board/widgets/all_expenses_item.dart';
+
+class AllExpensesItemListView extends StatelessWidget {
+  AllExpensesItemListView({super.key});
+
+  final List<AllExpensesItemHeaderModel> items = [
+    AllExpensesItemHeaderModel(
+      image: Assets.imagesMyInvestments,
+      title: 'Balance',
+      data: 'April 2022',
+      prise: r'$20,129',
+    ),
+    AllExpensesItemHeaderModel(
+      image: Assets.imagesCardReceive,
+      title: 'Income',
+      data: 'April 2022',
+      prise: r'$20,129',
+    ),
+    AllExpensesItemHeaderModel(
+      image: Assets.imagesCardSend,
+      title: 'Expenses',
+      data: 'April 2022',
+      prise: r'$20,129',
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: items.asMap().entries.map((e) {
+        int index = e.key;
+        var item = e.value;
+        if (index == 1) {
+          return Expanded(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12.0),
+              child: AllExpensesItem(itemModel: item, isSelected: false),
+            ),
+          );
+        } else {
+          return Expanded(
+            child: AllExpensesItem(itemModel: item, isSelected: false),
+          );
+        }
+      }).toList(),
+      // item
+      //     .map((e) => Expanded(child: AllExpensesItem(itemModel: e)))
+      //     .toList(),
+    );
+    // return ListView.builder(
+    //   shrinkWrap: false,
+    //   scrollDirection: Axis.horizontal,
+    //   physics: const NeverScrollableScrollPhysics(),
+    //   itemCount: item.length,
+    //   itemBuilder: (context, index) {
+    //     return AllExpensesItem(itemModel: item[index]);
+    //   },
+    // );
+  }
+}
