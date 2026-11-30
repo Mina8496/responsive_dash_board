@@ -6,11 +6,27 @@ class AllExpensesItemHeader extends StatelessWidget {
   final String image;
   @override
   Widget build(BuildContext context) {
-    return Container(
-      width: 60,
-      height: 60,
-      decoration: ShapeDecoration(color: Colors.white, shape: OvalBorder()),
-      child: SvgPicture.asset(image),
+    return Row(
+      children: [
+        Container(
+          width: 60,
+          height: 60,
+          padding: EdgeInsets.all(14),
+          decoration: ShapeDecoration(
+            color: Color(0xFFFAFAFA),
+            shape: OvalBorder(),
+          ),
+          child: SvgPicture.asset(image),
+        ),
+        const Spacer(),
+        Transform.rotate(
+          angle: -1.57079633 * 2,
+          child: const Icon(
+            Icons.arrow_back_ios_new_outlined,
+            color: Color(0xff064061),
+          ),
+        ),
+      ],
     );
   }
 }
