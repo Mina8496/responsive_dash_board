@@ -3,9 +3,15 @@ import 'package:responsive_dash_board/model/all_expenses_item_header_model.dart'
 import 'package:responsive_dash_board/utils/app_images.dart';
 import 'package:responsive_dash_board/widgets/all_expenses_item.dart';
 
-class AllExpensesItemListView extends StatelessWidget {
-  AllExpensesItemListView({super.key});
+class AllExpensesItemListView extends StatefulWidget {
+  const AllExpensesItemListView({super.key});
 
+  @override
+  State<AllExpensesItemListView> createState() =>
+      _AllExpensesItemListViewState();
+}
+
+class _AllExpensesItemListViewState extends State<AllExpensesItemListView> {
   final List<AllExpensesItemHeaderModel> items = [
     AllExpensesItemHeaderModel(
       image: Assets.imagesMyInvestments,
@@ -26,7 +32,7 @@ class AllExpensesItemListView extends StatelessWidget {
       prise: r'$20,129',
     ),
   ];
-
+  int selectedIndex = 0;
   @override
   Widget build(BuildContext context) {
     return Row(
@@ -35,14 +41,30 @@ class AllExpensesItemListView extends StatelessWidget {
         var item = e.value;
         if (index == 1) {
           return Expanded(
-            child: Padding(
-              padding: const EdgeInsets.symmetric(horizontal: 12.0),
-              child: AllExpensesItem(itemModel: item, isSelected: false),
+            child: GestureDetector(
+              onTap: () {
+                updateIndex(index);
+              },
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12.0),
+                child: AllExpensesItem(
+                  itemModel: item,
+                  isSelected: selectedIndex == index,
+                ),
+              ),
             ),
           );
         } else {
           return Expanded(
-            child: AllExpensesItem(itemModel: item, isSelected: false),
+            child: GestureDetector(
+              onTap: () {
+                updateIndex(index);
+              },
+              child: AllExpensesItem(
+                itemModel: item,
+                isSelected: selectedIndex == index,
+              ),
+            ),
           );
         }
       }).toList(),
@@ -59,5 +81,11 @@ class AllExpensesItemListView extends StatelessWidget {
     //     return AllExpensesItem(itemModel: item[index]);
     //   },
     // );
+  }
+
+  void updateIndex(int index) {
+    setState(() {
+      selectedIndex = index;
+    });
   }
 }
