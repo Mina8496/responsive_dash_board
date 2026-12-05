@@ -15,7 +15,7 @@ class QuickInvoiceHeader extends StatelessWidget {
             color: Color(0xFFFAFAFA),
             shape: OvalBorder(),
           ),
-          child: Icon(Icons.add, size: 18, color: Color(0xFF4EB7F2)),
+          child: Icon(Icons.add, color: Color(0xFF4EB7F2)),
         ),
       ],
     );
