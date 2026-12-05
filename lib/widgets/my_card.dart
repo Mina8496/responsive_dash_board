@@ -51,6 +51,7 @@ class MyCard extends StatelessWidget {
                     padding: const EdgeInsets.only(right: 16.0),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: CrossAxisAlignment.end,
                       children: [
                         Text(
                           '0918 8124 0042 8129',
