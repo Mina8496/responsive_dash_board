@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:responsive_dash_board/widgets/custom_buttom.dart';
 import 'package:responsive_dash_board/widgets/title_text_field.dart';
 
 class QuickInvoiceForm extends StatelessWidget {
@@ -16,7 +17,7 @@ class QuickInvoiceForm extends StatelessWidget {
                 title: 'Customer Name',
               ),
             ),
-            SizedBox(height: 16),
+            SizedBox(width: 16),
             Expanded(
               child: TitleTextField(
                 hint: 'type customer email',
@@ -34,13 +35,27 @@ class QuickInvoiceForm extends StatelessWidget {
                 title: 'Customer Name',
               ),
             ),
-            SizedBox(height: 16),
+            SizedBox(width: 16),
             Expanded(
               child: TitleTextField(
                 hint: 'type customer email',
                 title: 'Customer Email',
               ),
             ),
+          ],
+        ),
+        SizedBox(height: 24),
+        Row(
+          children: [
+            Expanded(
+              child: CustomButtom(
+                title: 'Send Money',
+                backGroundColor: Colors.white,
+                textColor: Color(0xff4DB7F2),
+              ),
+            ),
+            SizedBox(width: 24),
+            Expanded(child: CustomButtom(title: 'Send Money')),
           ],
         ),
       ],
