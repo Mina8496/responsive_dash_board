@@ -13,7 +13,10 @@ class DashboardDesktopLayout extends StatelessWidget {
         Expanded(child: CustomDrawer()),
         SizedBox(width: 32),
         Expanded(flex: 2, child: AllExpensesAndQuickInvoiceSection()),
-        Expanded(child: MyCard()),
+        SizedBox(width: 24),
+        Expanded(
+          child: Padding(padding: const EdgeInsets.all(24.0), child: MyCard()),
+        ),
       ],
     );
   }
