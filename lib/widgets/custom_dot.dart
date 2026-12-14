@@ -10,11 +10,11 @@ class CustomDotIndicator extends StatelessWidget {
       width: isActive ? 32 : 8,
       height: 8,
       decoration: ShapeDecoration(
-        color: isActive ? Color(0xff4DB7F2) : Colors.white,
+        color: isActive ? Color(0xff4DB7F2) : Color(0xffE8E8E8),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadiusGeometry.circular(12),
         ),
       ),
     );
   }
-}
+} 

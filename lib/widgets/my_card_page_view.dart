@@ -9,7 +9,10 @@ class MyCardPageView extends StatelessWidget {
   Widget build(BuildContext context) {
     return ExpandablePageView(
       scrollDirection: Axis.horizontal,
-      children: List.generate(3, (index) => MyCard()),
+      children: List.generate(
+        3,
+        (index) => Padding(padding: const EdgeInsets.all(8.0), child: MyCard()),
+      ),
     );
   }
 }

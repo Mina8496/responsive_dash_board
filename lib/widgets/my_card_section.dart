@@ -9,10 +9,12 @@ class MyCardSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text('My Card', style: AppStyles.styleSemiBold20),
         SizedBox(height: 20),
         MyCardPageView(),
+        SizedBox(height: 20),
         DotsIndicator(),
       ],
     );
