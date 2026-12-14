@@ -3,8 +3,26 @@ import 'package:responsive_dash_board/utils/app_styles.dart';
 import 'package:responsive_dash_board/widgets/dots_indicator.dart';
 import 'package:responsive_dash_board/widgets/my_card_page_view.dart';
 
-class MyCardSection extends StatelessWidget {
+class MyCardSection extends StatefulWidget {
   const MyCardSection({super.key});
+
+  @override
+  State<MyCardSection> createState() => _MyCardSectionState();
+}
+
+class _MyCardSectionState extends State<MyCardSection> {
+  late PageController pageController;
+  int currentPage = 0;
+
+  @override
+  void initState() {
+    pageController = PageController();
+    pageController.addListener(() {
+      currentPage = pageController.page!.round();
+      setState(() {});
+    });
+    super.initState();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -13,9 +31,9 @@ class MyCardSection extends StatelessWidget {
       children: [
         Text('My Card', style: AppStyles.styleSemiBold20),
         SizedBox(height: 20),
-        MyCardPageView(),
+        MyCardPageView(pageController: pageController),
         SizedBox(height: 20),
-        DotsIndicator(),
+        DotsIndicator(currentPage: currentPage),
       ],
     );
   }
