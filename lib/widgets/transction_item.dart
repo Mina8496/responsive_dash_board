@@ -16,7 +16,7 @@ class TransctionItem extends StatelessWidget {
         title: Text(transactionModel.title, style: AppStyles.styleSemiBold16),
         subtitle: Text(
           transactionModel.subTitle,
-          style: AppStyles.styleRegular16,
+          style: AppStyles.styleRegular16.copyWith(color: Color(0xFFAAAAAA)),
         ),
         trailing: Text(
           transactionModel.amount,
