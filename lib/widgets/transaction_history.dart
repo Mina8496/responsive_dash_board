@@ -17,6 +17,7 @@ class TransactionHistory extends StatelessWidget {
           '13 April 2022',
           style: AppStyles.styleMedium16.copyWith(color: Color(0xFFAAAAAA)),
         ),
+        SizedBox(height: 16),
         TransctionHistoryListView(),
       ],
     );
