@@ -11,8 +11,6 @@ class MyCard extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text('My Card', style: AppStyles.styleSemiBold20),
-        SizedBox(height: 20),
         AspectRatio(
           aspectRatio: 420 / 215,
           child: Container(
