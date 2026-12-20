@@ -12,7 +12,7 @@ class AdaptiveLayout extends StatelessWidget {
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constrais) {
-        if (constrais.maxWidth < 600) {
+        if (constrais.maxWidth < 800) {
           return mobileLayout(context);
         } else if (constrais.maxWidth < 1200) {
           return tabletLayout(context);
