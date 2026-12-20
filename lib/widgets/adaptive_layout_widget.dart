@@ -14,7 +14,7 @@ class AdaptiveLayout extends StatelessWidget {
       builder: (context, constrais) {
         if (constrais.maxWidth < 600) {
           return mobileLayout(context);
-        } else if (constrais.maxWidth < 900) {
+        } else if (constrais.maxWidth < 1200) {
           return tabletLayout(context);
         } else {
           return desktopLayout(context);
