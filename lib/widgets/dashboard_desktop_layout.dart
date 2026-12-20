@@ -13,13 +13,30 @@ class DashboardDesktopLayout extends StatelessWidget {
       children: [
         Expanded(child: CustomDrawer()),
         SizedBox(width: 32),
-        Expanded(flex: 2, child: AllExpensesAndQuickInvoiceSection()),
-        SizedBox(width: 24),
         Expanded(
-          child: Column(
-            children: [
-              MyCardAndTransctionHistory(),
-              Expanded(child: InComeSection()),
+          flex: 3,
+          child: CustomScrollView(
+            slivers: [
+              SliverFillRemaining(
+                hasScrollBody: false,
+                child: Row(
+                  children: [
+                    Expanded(
+                      flex: 2,
+                      child: AllExpensesAndQuickInvoiceSection(),
+                    ),
+                    SizedBox(width: 24),
+                    Expanded(
+                      child: Column(
+                        children: [
+                          MyCardAndTransctionHistory(),
+                          Expanded(child: InComeSection()),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
             ],
           ),
         ),

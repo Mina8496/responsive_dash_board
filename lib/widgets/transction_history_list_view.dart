@@ -26,12 +26,16 @@ class TransctionHistoryListView extends StatelessWidget {
   ];
   @override
   Widget build(BuildContext context) {
-    return ListView.builder(
-      itemCount: item.length,
-      shrinkWrap: true,
-      itemBuilder: (context, index) {
-        return TransctionItem(transactionModel: item[index]);
-      },
+    return Column(
+      children: item.map((e) => TransctionItem(transactionModel: e)).toList(),
     );
+
+    // ListView.builder(
+    //   itemCount: item.length,
+    //   shrinkWrap: true,
+    //   itemBuilder: (context, index) {
+    //     return TransctionItem(transactionModel: item[index]);
+    //   },
+    // );
   }
 }
