@@ -11,7 +11,12 @@ class InComeSectionBody extends StatelessWidget {
   Widget build(BuildContext context) {
     MediaQuery.of(context).size.width;
     return SizedConfig.width > SizedConfig.desktop && SizedConfig.width < 1750
-        ? Expanded(child: DetailedInComeChart())
+        ? Expanded(
+            child: Padding(
+              padding: const EdgeInsets.all(16.0),
+              child: DetailedInComeChart(),
+            ),
+          )
         : Row(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
