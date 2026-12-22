@@ -4,7 +4,7 @@ A Flutter finance dashboard UI that adapts to mobile, tablet, and desktop screen
 
 ## Screenshots
 
-| Desktop | Windows | Tablet |
+| Mac | Windows | Tablet |
 | --- | --- | --- |
 | <img src="screenShots/mac.png" alt="Dashboard on desktop" width="320"> | <img src="screenShots/windos.png" alt="Dashboard on Windows" width="320"> | <img src="screenShots/tablet.png" alt="Dashboard on tablet" width="320"> |
 
