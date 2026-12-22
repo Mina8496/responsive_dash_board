@@ -16,6 +16,7 @@ class CustomDrawer extends StatelessWidget {
       color: Colors.white,
       child: CustomScrollView(
         slivers: [
+          SliverToBoxAdapter(child: SizedBox(height: 24.0)),
           SliverToBoxAdapter(
             child: UserInfoListTitle(
               userInfoModel: UserInfoModel(
