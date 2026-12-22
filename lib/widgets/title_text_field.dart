@@ -12,7 +12,7 @@ class TitleTextField extends StatelessWidget {
       children: [
         Text(
           title,
-          style: AppStyles.styleBold16.copyWith(color: Color(0xFF064061)),
+          style: AppStyles.styleBold16(context).copyWith(color: Color(0xFF064061)),
         ),
         SizedBox(height: 12),
         CustomTextField(hint: hint),

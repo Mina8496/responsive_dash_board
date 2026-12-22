@@ -23,11 +23,11 @@ class InActiveAllExpensesItem extends StatelessWidget {
         children: [
           AllExpensesItemHeader(image: itemModel.image),
           SizedBox(height: 34),
-          Text(itemModel.title, style: AppStyles.styleSemiBold16),
+          Text(itemModel.title, style: AppStyles.styleSemiBold16(context)),
           SizedBox(height: 8),
-          Text(itemModel.data, style: AppStyles.styleRegular14),
+          Text(itemModel.data, style: AppStyles.styleRegular14(context)),
           SizedBox(height: 16),
-          Text(itemModel.prise, style: AppStyles.styleSemiBold24),
+          Text(itemModel.prise, style: AppStyles.styleSemiBold24(context)),
         ],
       ),
     );
@@ -60,17 +60,17 @@ class ActiveAllExpensesItem extends StatelessWidget {
           SizedBox(height: 34),
           Text(
             itemModel.title,
-            style: AppStyles.styleSemiBold16.copyWith(color: Colors.white),
+            style: AppStyles.styleSemiBold16(context).copyWith(color: Colors.white),
           ),
           SizedBox(height: 8),
           Text(
             itemModel.data,
-            style: AppStyles.styleRegular14.copyWith(color: Color(0xffFAFAFA)),
+            style: AppStyles.styleRegular14(context).copyWith(color: Color(0xffFAFAFA)),
           ),
           SizedBox(height: 16),
           Text(
             itemModel.prise,
-            style: AppStyles.styleSemiBold24.copyWith(color: Colors.white),
+            style: AppStyles.styleSemiBold24(context).copyWith(color: Colors.white),
           ),
         ],
       ),

@@ -26,7 +26,7 @@ class _DetailedInComeChartState extends State<DetailedInComeChart> {
         radius: activeIndex == 0 ? 60 : 50,
         value: 40,
         title: activeIndex == 0 ? 'Design service' : '40%',
-        titleStyle: AppStyles.styleRegular14.copyWith(
+        titleStyle: AppStyles.styleRegular14(context).copyWith(
           color: activeIndex == 0 ? Colors.black : Colors.white,
         ),
         titlePositionPercentageOffset: activeIndex == 0 ? 1.5 : null,
@@ -36,7 +36,7 @@ class _DetailedInComeChartState extends State<DetailedInComeChart> {
         radius: activeIndex == 1 ? 60 : 50,
         value: 25,
         title: activeIndex == 1 ? 'Design product' : '25%',
-        titleStyle: AppStyles.styleRegular14.copyWith(
+        titleStyle: AppStyles.styleRegular14(context).copyWith(
           color: activeIndex == 1 ? Colors.black : Colors.white,
         ),
         titlePositionPercentageOffset: activeIndex == 1 ? 2 : null,
@@ -46,7 +46,7 @@ class _DetailedInComeChartState extends State<DetailedInComeChart> {
         radius: activeIndex == 2 ? 60 : 50,
         value: 20,
         title: activeIndex == 2 ? 'Product royalti' : '20%',
-        titleStyle: AppStyles.styleRegular14.copyWith(
+        titleStyle: AppStyles.styleRegular14(context).copyWith(
           color: activeIndex == 2 ? Colors.black : Colors.white,
         ),
         titlePositionPercentageOffset: activeIndex == 2 ? 1.3 : null,
@@ -56,7 +56,7 @@ class _DetailedInComeChartState extends State<DetailedInComeChart> {
         radius: activeIndex == 3 ? 60 : 50,
         value: 22,
         title: activeIndex == 3 ? 'Other' : '22%',
-        titleStyle: AppStyles.styleRegular14.copyWith(
+        titleStyle: AppStyles.styleRegular14(context).copyWith(
           color: activeIndex == 3 ? Colors.black : Colors.white,
         ),
         titlePositionPercentageOffset: activeIndex == 3 ? 1.5 : null,

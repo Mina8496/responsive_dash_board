@@ -18,7 +18,7 @@ class RangeOption extends StatelessWidget {
       ),
       child: Row(
         children: [
-          Text('Monthly', style: AppStyles.styleMedium16),
+          Text('Monthly', style: AppStyles.styleMedium16(context)),
           SizedBox(width: 18),
           Transform.rotate(
             angle: -1.57079633,

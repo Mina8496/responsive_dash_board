@@ -14,7 +14,7 @@ class CustomTextField extends StatelessWidget {
         enabledBorder: buildBorder(),
         focusedBorder: buildBorder(),
         hintText: hint,
-        hintStyle: AppStyles.styleRegular16.copyWith(color: Color(0xFFAAAAAA)),
+        hintStyle: AppStyles.styleRegular16(context).copyWith(color: Color(0xFFAAAAAA)),
       ),
     );
   }
